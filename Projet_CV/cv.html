@@ -3,16 +3,15 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Léa Martin – CV</title>
+  <title>Hélia Baudey – CV</title>
 </head>
-<!--
-  id="haut" : cible du bouton « Retour en haut » du pied de page.
--->
+
+
 <body id="haut">
 
-  <!-- ========== EN-TÊTE : identique sur toutes les pages ========== -->
+  <!-- ========== EN-TÊTE ========== -->
   <header>
-    <p><a href="index.html">Léa Martin</a></p>
+    <p><a href="index.html">Hélia Baudey</a></p>
     <nav>
       <ul>
         <li><a href="index.html">Accueil</a></li>
@@ -34,10 +33,9 @@
       </p>
     </section>
 
-    <!-- Sommaire interne : liens vers les id des sections (ancres) -->
     <nav>
       <ul>
-        <li><a href="#formation">Formation</a></li>
+        <li><a href="#formation">Formations</a></li>
         <li><a href="#experiences">Expériences</a></li>
         <li><a href="#competences">Compétences</a></li>
         <li><a href="#certifications">Certifications</a></li>
@@ -46,10 +44,9 @@
       </ul>
     </nav>
 
-    <!-- ========== 1. FORMATION ========== -->
-    <!-- L'id sert de cible au sommaire -->
+    <!-- ========== FORMATION ========== -->
     <section id="formation">
-      <h2>Formation</h2>
+      <h2>Formations</h2>
 
       <article>
         <h3>Bachelor Informatique</h3>
@@ -58,75 +55,90 @@
       </article>
 
       <article>
-        <h3>Baccalauréat général – Spécialités NSI et Mathématiques</h3>
-        <p>Lycée Jean Moulin – Avignon</p>
-        <p><time datetime="2026">2026</time>, mention bien</p>
+        <h3>Licence Informatique</h3>
+        <p>Parcours CMI(1re année) – Avignon Université</p>
+        <p><time datetime="2025-08">Septembre 2025</time>
+        à <time datetime="2026-05">mai 2026</time>
+        </p>
+      </article>
+
+      <article>
+        <h3>Baccalauréat général – Spécialités Mathématiques, pysique et NSI</h3>
+        <p>Lycée Louis Pasteur – Avignon</p>
+        <p><time datetime="2025">2025</time>, avec mention</p>
       </article>
     </section>
 
-    <!-- ========== 2. EXPÉRIENCES ========== -->
+    <!-- ========== EXPÉRIENCES ========== -->
     <section id="experiences">
       <h2>Expériences</h2>
 
       <article>
-        <h3>Vendeuse – Librairie Le Marque-Page</h3>
+        <h3>Stagiaire en développement informatique — Newcleo, Avignon</h3>
         <p>
-          Job d'été, de <time datetime="2025-07">juillet</time>
-          à <time datetime="2025-08">août 2025</time>
+          Stage, de <time datetime="2026-06">juin</time>
+          à <time datetime="2026-07">juillet 2026</time>
         </p>
         <ul>
-          <li>Conseil et accueil des clients</li>
-          <li>Gestion des stocks et mise en rayon</li>
-          <li>Mise à jour des nouveautés sur la page Instagram de la librairie</li>
+          <li>Programmation en Python et C++ du prototype d'un robot Delta destiné à une usine de combustible nucléaire.</li>
+          <li>Développement de la génération de trajectoires, avec une précision de positionnement.</li>
         </ul>
       </article>
 
       <article>
-        <h3>Bénévole – Association Code pour Tous</h3>
-        <p><time datetime="2024">2024</time> – <time datetime="2026">2026</time></p>
+        <h3>Secouriste — Croix Blanche du Vaucluse</h3>
+        <p><time datetime="2024">étés 2024</time> et <time datetime="2026">2026</time></p>
         <ul>
-          <li>Animation d'ateliers d'initiation à Scratch pour des collégiens</li>
+          <li>Postes de secours sur des concerts et au Festival d'Avignon : premiers secours, respect strict des procédures,
+        travail en équipe.</li>
         </ul>
       </article>
+
+       <article>
+        <h3>Sapeur-pompière volontaire — caserne de Caumont-sur-Durance</h3>
+        <p><time datetime="2024">10/2024</time> à <time datetime="2025">06/2025</time></p>
+       </article>
+
+           <article>
+        <h3>Jobs : hôtesse de caisse chez Auchan en 2025, restauration en 2022 et 2023</h3>
+        </article>
     </section>
 
-    <!-- ========== 3. COMPÉTENCES ========== -->
+    <!-- ========== COMPÉTENCES ========== -->
     <section id="competences">
       <h2>Compétences</h2>
 
       <h3>Techniques</h3>
       <ul>
         <li><a href="index.html#projet-site-cv">HTML / CSS</a></li>
-        <li>Python (bases)</li>
-        <li><a href="index.html#projet-jeu">Scratch</a></li>
-      </ul>
+        <li>Python</li>
+        <li><a href="index.html#projet-pathfinding">C/C++</a></li>
+        <li><a href="index.html#projet-compte-personne">SQL</a></li>
+    </ul>
 
       <h3>Outils</h3>
       <ul>
         <li>VS Code</li>
-        <li><a href="index.html#projet-site-cv">Git et GitHub (découverte)</a></li>
-        <li><a href="index.html#projet-librairie">Figma (découverte)</a></li>
-      </ul>
+        <li>Git et GitHub</li>
+        <li>Linux (Debian)</li>
+        <li>Docker</li>
+        <li>Arduino IDE</li>
+        <li>Tinkercad</li>
+    </ul>
 
-      <h3>Savoir-être</h3>
-      <ul>
-        <li>Curiosité</li>
-        <li>Travail en équipe</li>
-        <li><a href="index.html#projet-jeu">Pédagogie</a></li>
-      </ul>
+        <h3>ESP32, capteurs, bus I2C, HTTP</h3>
     </section>
 
-    <!-- ========== 4. CERTIFICATIONS ========== -->
+    <!-- ========== CERTIFICATIONS ========== -->
     <section id="certifications">
       <h2>Certifications</h2>
       <ul>
-        <li>🇬🇧 TOEIC (anglais) – 850 points – <time datetime="2026">2026</time></li>
-        <li>👩‍⚕️ PSC1 – Prévention et secours civiques de niveau 1 – <time datetime="2025">2025</time></li>
-        <li>🎓 Certification Pix (compétences numériques) – 450 points – <time datetime="2026">2026</time></li>
+        <li>Diplôme Jeune Sapeur Pompier<time datetime="2024">2024</time></li>
+        <li>🎓 Certification Pix<time datetime="2025">2025</time></li>
       </ul>
     </section>
 
-    <!-- ========== 5. LANGUES ========== -->
+    <!-- ========== LANGUES ========== -->
     <section id="langues">
       <h2>Langues</h2>
       <table>
@@ -134,57 +146,50 @@
           <tr>
             <th scope="col">Langue</th>
             <th scope="col">Niveau</th>
-            <th scope="col">Certification</th>
           </tr>
         </thead>
         <tbody>
           <tr>
             <td>Français</td>
             <td>Langue maternelle</td>
-            <td>Aucune</td>
           </tr>
           <tr>
             <td>Anglais</td>
             <td>B2</td>
-            <td>TOEIC (850 points)</td>
           </tr>
           <tr>
-            <td>Espagnol</td>
-            <td>A2</td>
-            <td>Aucune</td>
+            <td>Italien</td>
+            <td>C1</td>
           </tr>
         </tbody>
       </table>
     </section>
 
-    <!-- ========== 6. CENTRES D'INTÉRÊT ========== -->
+    <!-- ========== CENTRES D'INTÉRÊT ========== -->
     <section id="interets">
       <h2>Centres d'intérêt</h2>
       <ul>
-        <li>Jeux vidéo indépendants</li>
-        <li>Photographie urbaine</li>
+        <li>Salle de sport</li>
         <li>Escalade en salle</li>
       </ul>
     </section>
 
   </main>
 
-  <!-- ========== PIED DE PAGE : identique sur toutes les pages ========== -->
+  <!-- ========== PIED DE PAGE ========== -->
   <footer>
     <p>
       En formation à
-      <!-- Lien sur une image : c'est le texte alternatif (alt) qui donne son nom au lien -->
       <a href="https://www.coda.school/" target="_blank">
         <img src="images/logo-coda.png" alt="CODA, École supérieure d'Informatique">
       </a>
     </p>
-    <!-- target="_blank" ouvre le lien dans un nouvel onglet -->
     <ul>
-      <li><a href="https://github.com/" target="_blank">Mon profil GitHub</a></li>
-      <li><a href="https://www.linkedin.com/" target="_blank">Mon profil LinkedIn</a></li>
-      <li><a href="docs/cv-lea-martin.pdf" target="_blank">Télécharger mon CV</a></li>
+      <li><a href="https://github.com/helia02" target="_blank">Mon profil GitHub</a></li>
+      <li><a href="https://www.linkedin.com/in/helia-baudey-804a08382/" target="_blank">Mon profil LinkedIn</a></li>
+      <li><a href="docs/cv-helia-baudey.pdf" target="_blank">Télécharger mon CV</a></li>
     </ul>
-    <p>&copy; 2026 Léa Martin</p>
+    <p>&copy; 2026 Hélia Baudey</p>
     <a href="#haut">Retour en haut</a>
   </footer>
 

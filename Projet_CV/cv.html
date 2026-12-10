@@ -3,16 +3,27 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="CV de Hélia Baudey : formation, expériences, compétences, langues et centres d'intérêt">
   <title>Hélia Baudey – CV</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:title" content="Hélia Baudey – CV">
+  <meta property="og:description" content="CV de Hélia Baudey : formation, expériences, compétences, langues et centres d'intérêt">
+
 </head>
 
 
 <body id="haut">
 
+     <a href="#contenu" class="lien-evitement">Aller au contenu</a>
+
   <!-- ========== EN-TÊTE ========== -->
   <header>
-    <p><a href="index.html">Hélia Baudey</a></p>
-    <nav>
+    <p class="logo"><a href="index.html">Hélia Baudey</a></p>
+    <nav aria-label="Menu principal">
       <ul>
         <li><a href="index.html">Accueil</a></li>
         <li><a href="index.html#projets">Projets</a></li>
@@ -25,11 +36,11 @@
   <main>
 
     <!-- ========== INTRODUCTION ========== -->
-    <section id="intro">
+    <section id="intro" class="hero">
       <h1>CV</h1>
       <p>Mon parcours en détail : formation, expériences et compétences.</p>
       <p>
-        <a href="docs/cv-lea-martin.pdf" target="_blank">Télécharger mon CV</a>
+        <a href="docs/cv-helia-baudey.pdf" target="_blank" class="bouton bouton-principal">Télécharger mon CV</a>
       </p>
     </section>
 
@@ -45,7 +56,7 @@
     </nav>
 
     <!-- ========== FORMATION ========== -->
-    <section id="formation">
+    <section id="formation" class="formation">
       <h2>Formations</h2>
 
       <article>
@@ -70,7 +81,7 @@
     </section>
 
     <!-- ========== EXPÉRIENCES ========== -->
-    <section id="experiences">
+    <section id="experiences" class="experiences">
       <h2>Expériences</h2>
 
       <article>
@@ -107,6 +118,9 @@
     <!-- ========== COMPÉTENCES ========== -->
     <section id="competences">
       <h2>Compétences</h2>
+
+      <div class="competences-groupes">
+      <div class="competences-groupe competences-techniques">
 
       <h3>Techniques</h3>
       <ul>
